@@ -44,9 +44,21 @@
             </div>
         </div>
         <div class="ticker">
-            <div class="ticker__inner">
-                <p class="ticker__content">Викторина Угадай число Переверни текст Простая арифметика Камень, ножницы,
-                    бумага Генератор случайных цветов</p>
+            <div class="ticker__inner">                    
+                <p class="ticker__content">
+                    Викторина
+                    <img src="./img/Звезда в ленте.png" alt="star" style="height: 30px; vertical-align: middle; margin: 0 15px;">
+                    Угадай число
+                    <img src="./img/Звезда в ленте.png" alt="star" style="height: 30px; vertical-align: middle; margin: 0 15px;">
+                    Переверни текст
+                    <img src="./img/Звезда в ленте.png" alt="star" style="height: 30px; vertical-align: middle; margin: 0 15px;">
+                    Простая арифметика
+                    <img src="./img/Звезда в ленте.png" alt="star" style="height: 30px; vertical-align: middle; margin: 0 15px;">
+                    Камень, ножницы, бумага
+                    <img src="./img/Звезда в ленте.png" alt="star" style="height: 30px; vertical-align: middle; margin: 0 15px;">
+                    Генератор случайных цветов
+                    <img src="./img/Звезда в ленте.png" alt="star" style="height: 30px; vertical-align: middle; margin: 0 15px;">
+                </p>
             </div>
         </div>
     </section>
@@ -181,7 +193,7 @@
                     <div class="minigames__info">
                         <h2 class="minigames__name">Генератор случайных цветов</h2>
                         <p class="minigames__desc">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
-                        <a href="#" class="minigames__btn">Играть!</a>
+                        <a href="#" class="minigames__btn color-start-btn">Играть!</a>
                     </div>
                 </div>
             </div>            
@@ -257,13 +269,17 @@
             </div>
         </div>
     </section>
-    <div id="quiz-modal" class="quiz-modal hidden">
-  <div class="quiz-modal-overlay"></div>
-  <div class="quiz-modal-content">
-    <button type="button" class="quiz-close-btn" aria-label="Закрыть">&times;</button>
-    <div id="quiz-container"></div>
-  </div>
+    <div id="color-modal" class="quiz-modal hidden">
+        <div class="quiz-modal-overlay"></div>
+        <div class="quiz-modal-content color-modal-content">
+            <button type="button" class="quiz-close-btn color-close-btn" aria-label="Закрыть">&times;</button>
+            <h2 class="color-modal-title">Генератор случайных цветов</h2>
+            <p class="color-modal-text">Нажимай на кнопку — и фон этого окна будет менять цвет!</p>
+            <button type="button" class="color-generate-btn">Сгенерировать цвет</button>
+            <p class="color-hex">Текущий цвет: —</p>
+        </div>
     </div>
+ 
     <footer class="footer center">
         <div class="footer__content">
             <p>Все права защищены.</p>
@@ -274,6 +290,7 @@
     <script src="hw-6.js"></script>
     <script src="hw-7.js"></script>
     <script src="hw-8.js"></script>
+    <script src="hw-10.js"></script>
 </body>
 
-</html>
+</html>       
