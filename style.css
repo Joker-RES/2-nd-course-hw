@@ -8,7 +8,9 @@ html,
 body {
     overflow-x: hidden;
 }
-
+html {
+    scroll-behavior: smooth;
+}
 .center {
     padding-left: 120px;
     padding-right: 120px;
@@ -1102,5 +1104,131 @@ body {
         padding: 24px;
     }
 
+}
+@media (min-width: 2560px) {
+    
+    .center {
+        padding-left: calc((100vw - 1200px) / 2);
+        padding-right: calc((100vw - 1200px) / 2);
+    }
+    
+    .top__star {
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    width: 23vw;
+    height: auto;
+    }
+    
+    .top__line--side {
+        position: absolute;
+        top: 35%;
+        right: 16%;
+        width: 7vw;
+        height: auto;
+    }
+
+    .top__line--below {
+        position: absolute;
+        top: 54%;
+        right: 3%;
+        width: 12vw;
+        height: auto;
+    }
+
+    .top__triangle {
+    position: absolute;
+    bottom: 20%;
+    right: 12%;
+    width: 3vw;
+    height: auto;
+    }
+    
+    .top__line--under-triangle {
+        position: absolute;
+        bottom: -3%;
+        right: 9%;
+        width: 2vw;
+        height: auto;
+    }
+
+    .top__line--above {
+    position: absolute;
+    top: 0%;
+    right: 20%;
+    width: 20vw;
+    height: auto;
+    }
+    .box-game__wrapper,
+    .top__wrapper {
+        max-width: none;
+        width: 100%;
+    }
+    .ticker {
+        margin-top: 200px;
+    }
+    
+    .box-game__star--outline {
+    position: absolute;
+    top: 53%;
+    right: 0%;
+    width: 28vw;
+    height: auto;
+    z-index: 1;
+    }
+    .box-game__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+
+    .box-game__card {
+        height: 512px;
+        margin-top: 0;
+    }
+
+    .box-game__card_small {
+        height: 473px;
+    }
+
+    .box-game__card_big {
+        height: 551px;
+        margin-top: -36px; /* тот же сдвиг вверх, что и на 1440 */
+    }
+
+    .box-game__img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .box-game__name {
+        font-size: 32px;
+    }
+
+    .box-game__number {
+        width: 108px;
+        height: 36px;
+        font-size: 16px;
+    }
+
+    .contur-bigstar-3 {
+    position: absolute;
+    top: 330%;
+    right: 3%;
+    width: 4.45vw;
+    height: auto;
+    z-index: 1;
+    transform: rotate(-5deg);
+    }
+
+    .contur-smallstar-3 {
+    position: absolute;
+    top: 340%;
+    right: 10%;
+    width: 2.2vw;
+    height: auto;
+    z-index: 1;
+    transform: rotate(-5deg);
+    }
 }
 
